@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form - Activity Management</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="form.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <button id="btn-back" class="icon-btn" onclick="window.history.back()">←</button>
+            <h1 id="form-title">สั่งของ</h1>
+        </header>
+
+        <main id="form-content">
+            <div class="card">
+                <form id="dynamic-form">
+                    <div class="input-group">
+                        <label>ชื่อสิ่งที่จะสั่ง / ชื่อ</label>
+                        <input type="text" placeholder="Item name / Name">
+                    </div>
+                    <div class="input-group">
+                        <label>ฝ่าย</label>
+                        <input type="text" placeholder="Department">
+                    </div>
+                    <div class="input-group">
+                        <label>จำนวน / จำนวนเงิน</label>
+                        <input type="text" placeholder="Quantity / Amount">
+                    </div>
+                    <div id="extra-fields">
+                        <div class="input-group">
+                            <label>สลิป</label>
+                            <input type="file">
+                        </div>
+                        <div class="input-group">
+                            <label>ใบเสร็จ</label>
+                            <input type="file">
+                        </div>
+                    </div>
+
+                    <button type="button" id="btn-submit-form" class="btn-primary">ยืนยัน</button>
+                </form>
+            </div>
+        </main>
+    </div>
+    <script>
+        // Simple logic to adapt title
+        const params = new URLSearchParams(window.location.search);
+        const type = params.get('type');
+        if (type === 'withdraw') {
+            document.getElementById('form-title').innerText = 'เบิกเงิน';
+        }
+
+        document.getElementById('btn-submit-form').onclick = () => {
+            alert('Submit Success!');
+            window.location.href = 'home.html';
+        };
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="supabase-config.js"></script>
+    <script src="protected.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,59 @@
+#tasks-content {
+    padding: 20px;
+    flex: 1;
+}
+
+.list-container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.task-card {
+    background: var(--card-bg);
+    border-radius: var(--border-radius-md);
+    padding: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    box-shadow: var(--card-shadow);
+    border: 1px solid var(--border-color);
+}
+
+.status-marker {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+.status-marker.red { background: #ef4444; }
+.status-marker.yellow { background: #f59e0b; }
+.status-marker.green { background: #10b981; }
+
+.task-info {
+    flex: 1;
+}
+
+.task-name {
+    margin: 0;
+    font-size: 1rem;
+    font-weight: 700;
+    color: #536493;
+}
+
+.task-date {
+    margin: 4px 0 0;
+    font-size: 0.75rem;
+    color: var(--text-sub);
+}
+
+.btn-detail {
+    background: #f1f5f9;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--primary-color);
+}
+

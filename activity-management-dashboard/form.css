@@ -1,0 +1,39 @@
+#form-content {
+    padding: 20px;
+}
+
+.card {
+    padding: 30px;
+    border-radius: 1.5rem;
+}
+
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    font-size: 14px;
+    color: var(--text-main);
+    margin-bottom: 8px;
+    font-weight: 500;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 0.75rem;
+    box-sizing: border-box;
+}
+
+.btn-primary {
+    width: 100%;
+    background: var(--text-main);
+    color: white;
+    padding: 15px;
+    border-radius: 2rem;
+    margin-top: 20px;
+}
+

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ลงทะเบียน - Activity Management</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+    <div id="login-screen" class="login-container">
+        <div id="login-card" class="card">
+            <div id="logo-container">
+                <div id="logo-circle">
+                    <span id="logo-icon">Ψ</span>
+                </div>
+            </div>
+            <h2 id="login-title">ลงทะเบียน</h2>
+            
+            <form id="register-form">
+                <div class="input-group">
+                    <label for="reg-email">อีเมล</label>
+                    <input type="email" id="reg-email" placeholder="example@email.com">
+                </div>
+                <div class="input-group">
+                    <label for="reg-pwd">รหัสผ่าน</label>
+                    <input type="password" id="reg-pwd" placeholder="อย่างน้อย 6 ตัวอักษร">
+                </div>
+                
+                <button type="button" id="btn-register-submit" class="btn-primary">ลงทะเบียน</button>
+            </form>
+            
+            <a href="login.html" id="link-login" class="link-text">มีบัญชีอยู่แล้ว? เข้าสู่ระบบ</a>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="supabase-config.js"></script>
+    <script src="script.js"></script>
+    <script src="register.js"></script>
+</body>
+</html>

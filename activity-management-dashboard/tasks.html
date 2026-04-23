@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tasks - Activity Management</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="tasks.css">
+</head>
+<body>
+    <div id="tasks-container" class="container">
+        <header id="tasks-header">
+            <button class="icon-btn" onclick="location.href='activity.html'">←</button>
+            <h1 id="tasks-title">งานที่ต้องทำ</h1>
+        </header>
+
+        <main id="tasks-content">
+                <div id="task-list" class="list-container">
+                    <!-- Tasks will be injected here -->
+                </div>
+            </main>
+        </div>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="supabase-config.js"></script>
+    <script src="protected.js"></script>
+    <script src="script.js"></script>
+        <script>
+            document.addEventListener('DOMContentLoaded', () => {
+                const params = new URLSearchParams(window.location.search);
+                const activityId = params.get('id') || "1";
+                const data = activitiesData.joined[activityId];
+                
+                if (data) {
+                    const list = document.getElementById('task-list');
+                    list.innerHTML = '';
+                    data.tasks.forEach(task => {
+                        const card = document.createElement('div');
+                        card.className = 'task-card';
+                        card.innerHTML = `
+                            <div class="status-marker ${task.status}"></div>
+                            <div class="task-info">
+                                <h3 class="task-name">${task.name}</h3>
+                                <p class="task-date">กำหนดการ: ${task.date}</p>
+                            </div>
+                            <button class="btn-detail">รายละเอียด</button>
+                        `;
+                        list.appendChild(card);
+                    });
+                }
+            });
+        </script>
+    </body>
+    </html>

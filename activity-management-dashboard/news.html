@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>News - Available Activities</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="news.css">
+</head>
+<body>
+    <div id="news-container" class="container">
+        <header>
+            <button class="icon-btn" onclick="location.href='home.html'">🏠</button>
+            <h1>ค้นหากิจกรรม</h1>
+        </header>
+
+        <main id="news-content">
+            <div class="news-list">
+                <!-- Activity 1 -->
+                <div class="news-card" onclick="location.href='details.html'">
+                    <div class="status-marker red"></div>
+                    <div class="news-info">
+                        <h3 class="news-title">ค่ายจิตอาสานามัย</h3>
+                        <p class="news-meta">ค่ายสำหรับจิตอาสาที่อำเภอเขาใหญ่ 3 วัน 4 คืน...</p>
+                        <p class="news-date">วันจัดกิจกรรม: 2/9/70</p>
+                    </div>
+                    <button class="btn-more">รายละเอียด</button>
+                </div>
+
+                <!-- Activity 2 -->
+                <div class="news-card">
+                    <div class="status-marker blue"></div>
+                    <div class="news-info">
+                        <h3 class="news-title">ค่ายปลูกป่า</h3>
+                        <p class="news-meta">ค่ายปลูกป่ารักษ์โลกที่อำเภอริมเขื่อน...</p>
+                        <p class="news-date">วันจัดกิจกรรม: 14/8/70</p>
+                    </div>
+                    <button class="btn-more">รายละเอียด</button>
+                </div>
+
+                <!-- Activity 3 -->
+                <div class="news-card">
+                    <div class="status-marker yellow"></div>
+                    <div class="news-info">
+                        <h3 class="news-title">ประกวดร้องเพลง</h3>
+                        <p class="news-meta">ประกวดร้องเพลงสากล ชิงเงินรางวัล 20,000 บาท...</p>
+                        <p class="news-date">วันจัดกิจกรรม: 10/10/70</p>
+                    </div>
+                    <button class="btn-more">รายละเอียด</button>
+                </div>
+            </div>
+        </main>
+
+        <nav class="nav-bar">
+            <a href="home.html" class="nav-item">
+                <span>🏠</span>
+                <span>Home</span>
+            </a>
+            <a href="news.html" class="nav-item active">
+                <span>📰</span>
+                <span>News</span>
+            </a>
+            <a href="#" id="btn-logout" class="nav-item">
+                <span>👤</span>
+                <span>Logout</span>
+            </a>
+        </nav>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="supabase-config.js"></script>
+    <script src="protected.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

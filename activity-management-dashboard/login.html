@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Activity Management</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="login.css">
+</head>
+
+<body>
+    <div id="login-screen" class="login-container">
+        <div id="login-card" class="card">
+            <div id="logo-container">
+                <div id="logo-circle">
+                    <span id="logo-icon">Ψ</span>
+                </div>
+            </div>
+            <h2 id="login-title">เข้าสู่ระบบ</h2>
+
+            <form id="login-form">
+                <div class="input-group">
+                    <label for="uid">Email / รหัสนิสิต</label>
+                    <input type="email" id="uid" placeholder="Email or Student ID">
+                </div>
+                <div class="input-group">
+                    <label for="pwd">รหัสผ่าน</label>
+                    <input type="password" id="pwd" placeholder="Password">
+                </div>
+
+                <button type="button" id="btn-login-submit" class="btn-primary">เข้าสู่ระบบ</button>
+            </form>
+
+            <a href="register.html" id="link-register" class="link-text">ลงทะเบียน</a>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="supabase-config.js"></script>
+    <script src="script.js"></script>
+    <script src="login.js"></script>
+</body>
+
+</html>

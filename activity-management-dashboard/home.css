@@ -1,0 +1,93 @@
+#home-content {
+    padding: 20px;
+    flex: 1;
+}
+
+.list-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.joined-card {
+    background: var(--card-bg);
+    border-radius: var(--border-radius-lg);
+    padding: 25px;
+    border: 1px solid var(--border-color);
+    box-shadow: var(--card-shadow);
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.joined-card:active {
+    transform: scale(0.98);
+}
+
+.activity-title {
+    margin: 0;
+    font-size: 1.25rem;
+    color: #536493;
+    font-weight: 700;
+}
+
+.role-text {
+    margin: 5px 0 15px;
+    font-size: 0.875rem;
+    color: var(--text-sub);
+}
+
+.appointment {
+    font-size: 0.875rem;
+    font-weight: 500;
+    margin-bottom: 12px;
+}
+
+.status-dots {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.dot {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.dot.red { background: #ef4444; }
+.dot.yellow { background: #f59e0b; }
+.dot.green { background: #10b981; }
+
+.progress-wrap {
+    height: 8px;
+    background: #e2e8f0;
+    border-radius: 4px;
+    overflow: hidden;
+    margin-bottom: 8px;
+    box-shadow: inset 0 1px 2px rgba(0,0,0,0.1);
+}
+
+.progress-bar {
+    height: 100%;
+    background: #ef4444;
+}
+
+.date-tag {
+    font-size: 12px;
+    color: var(--text-sub);
+    text-align: right;
+    margin: 0;
+}
+
+.fab {
+    position: fixed;
+    bottom: 6rem;
+    right: 2rem;
+    background: #536493;
+}

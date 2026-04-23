@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Details - Activity Management</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="details.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <button id="btn-back" class="icon-btn" onclick="window.history.back()">←</button>
+            <h1>รายละเอียด</h1>
+        </header>
+
+        <main id="details-content" class="card">
+            <h2 id="detail-title">ค่ายจิตอาสานามัย</h2>
+
+            <div class="detail-body">
+                <p>เพียงแค่เธอ รับมันไป ความหวังดีจากฉัน ไม่อาจจะหยุด..คำสั่งของหัวใจ
+                    ที่สั่งให้ทำเพื่อเธอค่ายอนามัยชุมชนครั้งที่ 27 🩺</p>
+                <p>🤩🤩🤩🤩🤩🤩🤩🤩🤩🤩</p>
+
+                <p>ในรอบนี้เปิดรับสตาฟในหลากหลายตำแหน่งไม่ว่าจะเป้น:</p>
+                <ul>
+                    <li>โครงสารา</li>
+                    <li>โครงสัมพันธ์ชาวบ้าน</li>
+                    <li>โครงบำเพ็ญประโยชน์</li>
+                </ul>
+
+                <div class="alert-box">
+                    <p>📣 สมัครได้ตั้งแต่วันที่ 21 - 26 เมษายนนี้เท่านั้น และจะมีการสัมภาษณ์ในวันที่ 5 - 11 พฤษภาคม</p>
+                    <p>ใครสนใจจิ้มลิ้งค์ข้างล่างนี้ได้เลย 👇</p>
+                    <a href="https://forms.gle/B7iuRDuJsScVGxMp8" target="_blank"
+                        class="external-link">https://forms.gle/B7iuRDuJsScVGxMp8</a>
+                </div>
+
+                <div class="contact-info">
+                    <p>สอบถามรายละเอียดเพิ่มเติมได้ที่</p>
+                    <p>อันอัน #3 ไลน์ axxnerr</p>
+                    <p>ไข่มุก #3 ไลน์ 0981529551</p>
+                </div>
+            </div>
+
+            <button id="btn-close-details" class="btn-text" onclick="window.history.back()">ปิด</button>
+        </main>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="supabase-config.js"></script>
+    <script src="protected.js"></script>
+</body>
+
+</html>

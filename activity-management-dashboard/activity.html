@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="activity.css">
+</head>
+<body>
+    <div id="main-container" class="container">
+        <header id="profile-header">
+            <button class="icon-btn" onclick="location.href='home.html'">🏠</button>
+            <h1 id="app-title">ค่ายเจาะจิต 2026</h1>
+        </header>
+
+        <main id="profile-content">
+            <div id="user-info-card" class="card">
+                <div class="card-status-info" style="margin-top: 0">
+                   <p class="announcement-title">ประกาศ</p>
+                   <div class="announcement-box">
+                       <p>- ประชุมฝ่าย 2 ทุ่ม</p>
+                       <p>- ประชุมรวม 10/12/69</p>
+                       <div class="item-count">ของที่สั่ง ได้แล้ว 2/5 ชิ้น</div>
+                       <div class="progress-wrap-mini">
+                           <div class="progress-mini" style="width: 30%"></div>
+                           <span class="progress-text">2500 / 50000</span>
+                       </div>
+                   </div>
+                </div>
+            </div>
+
+            <div id="action-grid" class="grid-container">
+                <button id="btn-orders" class="grid-item">
+                    <span class="icon">🛒</span>
+                    <span class="label">Orders</span>
+                </button>
+                <button id="btn-tasks" class="grid-item">
+                    <span class="icon">📋</span>
+                    <span class="label">Tasks</span>
+                </button>
+                <button id="btn-withdraw" class="grid-item">
+                    <span class="icon">💰</span>
+                    <span class="label">Withdraw</span>
+                </button>
+                <button id="btn-docs" class="grid-item">
+                    <span class="icon">📄</span>
+                    <span class="label">Documents</span>
+                </button>
+            </div>
+
+            <div id="floating-btn-container">
+                <button id="fab-add" class="fab">+</button>
+            </div>
+        </main>
+
+        <nav id="bottom-nav" class="nav-bar">
+            <a href="home.html" class="nav-item">
+                <span>🏠</span>
+                <span>Home</span>
+            </a>
+            <a href="news.html" class="nav-item">
+                <span>📰</span>
+                <span>News</span>
+            </a>
+            <a href="#" id="btn-logout" class="nav-item">
+                <span>👤</span>
+                <span>Logout</span>
+            </a>
+        </nav>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="supabase-config.js"></script>
+    <script src="protected.js"></script>
+    <script src="script.js"></script>
+    <script src="activity.js"></script>
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Joined Activities</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="home.css">
+</head>
+<body>
+    <div id="home-container" class="container">
+        <header>
+            <h1>กิจกรรมของฉัน</h1>
+        </header>
+
+        <main id="home-content">
+            <div id="joined-list" class="list-container">
+                <!-- Activity 1 -->
+                <div class="joined-card" onclick="location.href='activity.html?id=1'">
+                    <div class="card-header">
+                        <h2 class="activity-title">ค่ายเจาะจิต 2026</h2>
+                        <p class="role-text">ตำแหน่ง: เนื้อหา</p>
+                    </div>
+                    <div class="card-body">
+                        <p class="appointment">นัดหมายวันนี้ ประชุม 20.00</p>
+                        <div class="status-dots">
+                            <span class="dot red">2</span>
+                            <span class="dot yellow">4</span>
+                            <span class="dot green">3</span>
+                        </div>
+                        <div class="progress-wrap">
+                            <div class="progress-bar" style="width: 65%"></div>
+                        </div>
+                        <p class="date-tag">วันจัดกิจกรรม: 15/1/70</p>
+                    </div>
+                </div>
+
+                <!-- Activity 2 -->
+                <div class="joined-card" onclick="location.href='activity.html?id=2'">
+                    <div class="card-header">
+                        <h2 class="activity-title">ค่ายสามพบ 2026</h2>
+                        <p class="role-text">ตำแหน่ง: พี่ฐาน</p>
+                    </div>
+                    <div class="card-body">
+                        <p class="appointment">นัดหมายวันนี้ -</p>
+                        <div class="status-dots">
+                            <span class="dot red">0</span>
+                            <span class="dot yellow">0</span>
+                            <span class="dot green">2</span>
+                        </div>
+                        <div class="progress-wrap">
+                            <div class="progress-bar" style="width: 20%"></div>
+                        </div>
+                        <p class="date-tag">วันจัดกิจกรรม: 20/7/70</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="floating-action">
+                <button id="btn-search-new" class="fab" onclick="location.href='news.html'">+</button>
+            </div>
+        </main>
+
+        <nav class="nav-bar">
+            <a href="home.html" class="nav-item active">
+                <span>🏠</span>
+                <span>Home</span>
+            </a>
+            <a href="news.html" class="nav-item">
+                <span>📰</span>
+                <span>News</span>
+            </a>
+            <a href="#" id="btn-logout" class="nav-item">
+                <span>👤</span>
+                <span>Logout</span>
+            </a>
+        </nav>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="supabase-config.js"></script>
+    <script src="protected.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

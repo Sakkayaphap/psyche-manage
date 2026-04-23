@@ -1,0 +1,48 @@
+#details-content {
+    margin: 20px;
+    padding: 30px;
+    border-radius: 1.5rem;
+    line-height: 1.6;
+}
+
+#detail-title {
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 22px;
+    color: var(--text-main);
+}
+
+.detail-body {
+    font-size: 14px;
+    color: #475569;
+}
+
+.alert-box {
+    background: #f1f5f9;
+    padding: 15px;
+    border-radius: 1rem;
+    margin: 20px 0;
+    border-left: 4px solid var(--primary-color);
+}
+
+.external-link {
+    color: var(--primary-color);
+    word-break: break-all;
+    font-weight: 600;
+}
+
+.contact-info {
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px dashed #cbd5e1;
+}
+
+.btn-text {
+    width: 100%;
+    margin-top: 30px;
+    background: none;
+    color: var(--text-main);
+    font-weight: 700;
+    font-size: 16px;
+    padding: 10px;
+}
